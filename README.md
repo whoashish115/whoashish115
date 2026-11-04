@@ -7,9 +7,6 @@ I’m constantly experimenting with new ideas, often exploring different directi
 
 [Website](https://whoashish.com) · [Email](mailto:whoashish115@gmail.com) · [X](https://x.com/whoashish115) · [Hugging Face](https://huggingface.co/whoashish115) · [Kaggle](https://www.kaggle.com/whoashish115) · [CivitAI](https://civitai.com/user/whoashish115) · [Tensor Art](https://tensor.art/u/1048940538838970806) · [ModelScope](https://modelscope.ai/profile/whoashish115) · [Zenn](https://zenn.dev/whoashish115)
 
- - every sponsorship helps me keep building and researching
-
-Thanks for stopping by :)
 
 <img src="https://count.getloli.com/@whoashish115?name=whoashish115&theme=original-new&padding=10&offset=0&align=top&scale=1.6&pixelated=1&darkmode=auto" width="550" />
 
