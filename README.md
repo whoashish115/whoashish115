@@ -18,9 +18,9 @@ I’m constantly experimenting with new ideas, often exploring different directi
 <img src="assets/images/upi.png"   style='border:0px;'  width="24%" />
 <a href='https://ko-fi.com/Z3R025R8LX' target='_blank'><img  style='border:0px;' width="160" src='assets/images/kofi.png' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
 
- <br/> <br/>
+ <br/>
 
-Github Sponsor: [https://github.com/sponsors/whoashish115](https://github.com/sponsors/whoashish115) <br/><br/>
+Github Sponsor: [https://github.com/sponsors/whoashish115](https://github.com/sponsors/whoashish115) <br/>
 BTC : bc1q25q8g372hw8xxjajvrly9sevtdjrmwmcz6v53s <br/>
 ETH : 0xD0197b2CD90eDfC47E24fc1053de7B14D6cC140E <br/>
 LTC : ltc1qsdj4erysxqzn2g6fyketn95shth78llzhymmq4 <br/>
