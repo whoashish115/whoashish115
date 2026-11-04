@@ -19,8 +19,8 @@ Thanks for stopping by :)
 <summary>Support Me (^◕.◕^)</summary>
 
 <br/>
-<img src="assets/images/paypal.png"  style='border:0px;'  width="31%" />
-<img src="assets/images/upi.png"   style='border:0px;'  width="30%" />
+<img src="assets/images/paypal.png"  style='border:0px;'  width="21%" />
+<img src="assets/images/upi.png"   style='border:0px;'  width="20%" />
 <a href='https://ko-fi.com/Z3R025R8LX' target='_blank'><img  style='border:0px;' width="123" src='assets/images/kofi.png' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
 
  <br/>
