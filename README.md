@@ -11,7 +11,39 @@ I’m constantly experimenting with new ideas, often exploring different directi
 <img src="https://count.getloli.com/@whoashish115?name=whoashish115&theme=original-new&padding=10&offset=0&align=top&scale=1.6&pixelated=1&darkmode=auto" width="550" />
 
 <details>
-<summary>Support Me (^◕.◕^)</summary>
+  <summary><b>Activity Stats ᓚᘏᗢ</b></summary>
+  <br/>
+
+  <table>
+    <tr>
+      <td width="50%">
+        <a href="https://gitroll.io/profile/unss7GM4EMEXJtqhomd9boD8O7ou1">
+          <img src="https://gitroll.io/api/badges/profiles/v1/unss7GM4EMEXJtqhomd9boD8O7ou1?theme=tokyoNight" width="100%" alt="GitRoll Profile Badge"/>
+        </a>
+      </td>
+      <td width="50%">
+        <a href="https://ghfind.com/u/whoashish115?ref=badge">
+          <img src="https://ghfind.com/api/card/whoashish115?theme=dark&qr=0" width="100%" alt="GitHub Roast"/>
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%">
+        <a href="https://ghfind.com/u/whoashish115?ref=badge">
+          <img src="https://ghfind.com/api/card/whoashish115?theme=dark&variant=path&qr=0" width="100%" alt="GitHub Path"/>
+        </a>
+      </td>
+      <td width="50%">
+        <a href="https://ghfind.com/u/whoashish115?ref=badge">
+          <img src="https://ghfind.com/api/card/whoashish115?theme=dark&variant=work&qr=0" width="100%" alt="GitHub Work"/>
+        </a>
+      </td>
+    </tr>
+  </table>
+</details>
+
+<details>
+<summary><b>Support Me (^◕.◕^)</b></summary>
 
 <br/>
 <img src="assets/images/paypal.png"  style='border:0px;'  width="25%" />
