@@ -7,8 +7,28 @@ I’m constantly experimenting with new ideas, often exploring different directi
 
 [Website](https://whoashish.com) · [Email](mailto:whoashish115@gmail.com) · [X](https://x.com/whoashish115) · [Hugging Face](https://huggingface.co/whoashish115) · [Kaggle](https://www.kaggle.com/whoashish115) · [CivitAI](https://civitai.com/user/whoashish115) · [Tensor Art](https://tensor.art/u/1048940538838970806) · [ModelScope](https://modelscope.ai/profile/whoashish115) · [Zenn](https://zenn.dev/whoashish115)
 
-[Sponsor](https://github.com/sponsors/whoashish115) - every sponsorship helps me keep building and researching
+ - every sponsorship helps me keep building and researching
 
 Thanks for stopping by :)
 
-  <img src="https://count.getloli.com/@whoashish115?name=whoashish115&theme=original-new&padding=10&offset=0&align=top&scale=1.6&pixelated=1&darkmode=auto" width="550" />
+<img src="https://count.getloli.com/@whoashish115?name=whoashish115&theme=original-new&padding=10&offset=0&align=top&scale=1.6&pixelated=1&darkmode=auto" width="550" />
+
+<br/>
+
+<details>
+<summary>Support Me (^◕.◕^)</summary>
+
+<br/>
+<img src="assets/images/paypal.png"  style='border:0px;'  width="31%" />
+<img src="assets/images/upi.png"   style='border:0px;'  width="30%" />
+<a href='https://ko-fi.com/Z3R025R8LX' target='_blank'><img  style='border:0px;' width="123" src='assets/images/kofi.png' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
+
+ <br/>
+
+Github Sponsor: [https://github.com/sponsors/whoashish115](https://github.com/sponsors/whoashish115) <br/><br/>
+BTC : bc1q25q8g372hw8xxjajvrly9sevtdjrmwmcz6v53s <br/>
+ETH : 0xD0197b2CD90eDfC47E24fc1053de7B14D6cC140E <br/>
+LTC : ltc1qsdj4erysxqzn2g6fyketn95shth78llzhymmq4 <br/>
+XMR : 436xF8q4VAA1LaVMpQPxh8D3QLxYpX9mR36Jpt9UiXkJRex21BnSmcHegv3NncpB9WPj6jwDw7rWQUaJuK94QaN73ASSwwC
+
+</details>
