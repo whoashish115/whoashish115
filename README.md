@@ -10,6 +10,9 @@ I’m constantly experimenting with new ideas, often exploring different directi
 
 <img src="https://count.getloli.com/@whoashish115?name=whoashish115&theme=original-new&padding=10&offset=0&align=top&scale=1.6&pixelated=1&darkmode=auto" width="550" />
 
+
+Discord: https://discord.gg/K9DgfpPjfw
+
 <details>
   <summary><b>Activity Stats ᓚᘏᗢ</b></summary>
   <br/>
