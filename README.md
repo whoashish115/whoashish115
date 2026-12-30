@@ -1,6 +1,7 @@
 # Konnichiwa! UwU :3
 
-I love exploring **frontier AI, generative models, and accelerated computing**, particularly LLMs, diffusion models, world models, and AI hardware. Currently learning about human autoresearch, mechanistic interpretability, and recursive self-improvement (RSI).
+I love exploring **frontier AI, generative models, and accelerated computing**, particularly LLMs, diffusion models, world models, and AI hardware.
+I'm currently learning about automated AI research, mechanistic interpretability, and recursive self-improvement (RSI), particularly how AI systems can understand their own behavior, conduct research autonomously, and improve their capabilities over time.
 
 Much of my time goes into building models from scratch, reproducing research ideas, and experimenting in different directions, following whatever sparks my curiosity. Some experiments evolve into larger projects, while others simply help me understand something new and lead me to the next idea.
 
