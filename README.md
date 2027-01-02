@@ -3,7 +3,7 @@
 I love exploring **frontier AI, generative models, and accelerated computing**, particularly LLMs, diffusion models, world models, and AI hardware.
 I'm currently learning about human autoresearch, mechanistic interpretability, and recursive self-improvement (RSI).
 
-Much of my time goes into building models from scratch, reproducing research ideas, and experimenting in different directions, following whatever sparks my curiosity. Some experiments evolve into larger projects, while others simply help me understand something new and lead me to the next idea.
+Much of my time goes into building models from scratch, reproducing research ideas, and experimenting whatever sparks my curiosity. Some experiments evolve into larger projects, while others simply help me understand something new and lead me to the next idea.
 
 [Website](https://whoashish.com) · [Email](mailto:hello@whoashish.com) · [X](https://x.com/whoashish115) · [Hugging Face](https://huggingface.co/whoashish115) · [Kaggle](https://www.kaggle.com/whoashish115)
 
